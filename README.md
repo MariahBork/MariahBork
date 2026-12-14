@@ -29,9 +29,6 @@
 
 ### 🎨 Portfolio Lab
 <p align="center">
-  <img src="https://i.gifer.com/ZZ5H.gif" width="40" alt="loading"/>
-  <br>
-  <br>
   <b>Portfolio Lab</b> — A "Portifolio of Portifolios" that contains all kinds of different models and styles of portifolios that I have created so far  
 </p>
 
@@ -39,9 +36,6 @@
 
 ### 💻 SaaS Design
 <p align="center">
-  <img src="https://i.gifer.com/ZZ5H.gif" width="40" alt="loading"/>
-  <br>
-  <br>
   <b>SaaS Design</b> — UI/UX concepts for SaaS platforms  
   <br>
   <sub>Dashboards • Landing pages • Design systems • User flows</sub>
@@ -51,9 +45,6 @@
 
 ### 🖥️ Cyber Dashboard
 <p align="center">
-  <img src="https://i.gifer.com/ZZ5H.gif" width="40" alt="loading"/>
-  <br>
-  <br>
   <b>Cyber Dashboard</b> — A glowing dashboard with real-time animations  
 </p>
 
@@ -61,9 +52,6 @@
 
 ### 🎮 Indie Game Prototype
 <p align="center">
-  <img src="https://i.gifer.com/ZZ5H.gif" width="40" alt="loading"/>
-  <br>
-  <br>
   <b>Indie Game Prototype</b> — A 2D indie game experiment mixing art & mechanics  
 </p>
 
@@ -89,9 +77,9 @@
 
 ## 🕹️ Interactive 3D Models
 <p align="center">
-  <img src="https://i.gifer.com/ZZ5H.gif" width="40" alt="loading"/>
-  <br>
-  
+  <i>Em construção — os modelos 3D interativos chegam aqui em breve.</i>
+</p>
+
 ---
 
 ## 🎬 Motion & Style
