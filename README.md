@@ -4,23 +4,27 @@
 </p>
 
 # ✨ Hi, I'm Mariah Bork ✨
-> Digital Artist • Web Designer • Game Designer • Creative Developer  
-> Blending **art, code, and motion** into immersive experiences.
+> Front-end Developer • Game Designer • Pixel Artist • Creative Developer  
+> Turning **art and code** into things people enjoy using.
 
 ---
 
 ## 🎭 About Me
-- 🎨 Graphic designer & creative coder passionate about **visual storytelling**.  
-- 🖌️ Exploring the intersection of **animation, design, and technology**.  
-- 🌐 Building interactive experiences with **web design & motion graphics**.  
-- 🎮 Designing **game worlds, mechanics, and immersive player experiences**.  
-- 🎬 Inspired by **cyberpunk aesthetics, glitch art, neon vibes and PIXEL ART!**  
+- 🎨 Front-end and games — both only work when someone else can actually use them.
+- 🖌️ Exploring the space where **pixel art meets interface**: art you can click.
+- 🌐 Building interactive experiences with **HTML, CSS and JavaScript**, no framework in the way.
+- 🎮 Designing **game systems** — mechanics that teach something without saying it out loud.
+- 🍃 Inspired by **cozy and cute aesthetics, plants, warm light and PIXEL ART**.
+
+In progress: **My Creative Space**, a cozy pixel-art portfolio where the art is the
+page — each room holds a section, and the small games from my degree will be
+playable inside it.
 
 ---
 
 ## 🛠️ Tools & Skills
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=photoshop,illustrator,figma,blender,aftereffects,unity,unreal,js,react,threejs,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=js,html,css,cs,cpp,java,python,unity,godot,git,github,vscode,photoshop,illustrator,figma" />
 </p>
 
 ---
@@ -29,7 +33,9 @@
 
 ### 🎨 Portfolio Lab
 <p align="center">
-  <b>Portfolio Lab</b> — A "Portifolio of Portifolios" that contains all kinds of different models and styles of portifolios that I have created so far  
+  <b>Portfolio Lab</b> — A "Portfolio of Portfolios": the same content rebuilt in ten different visual styles, to compare design approaches on a shared structure  
+  <br>
+  <sub>🚧 In progress — being filled in as I finish each style</sub>
 </p>
 
 ---
@@ -39,20 +45,26 @@
   <b>SaaS Design</b> — UI/UX concepts for SaaS platforms  
   <br>
   <sub>Dashboards • Landing pages • Design systems • User flows</sub>
+  <br>
+  <sub>🚧 In progress — concept studies, not finished products</sub>
 </p>
 
 ---
 
-### 🖥️ Cyber Dashboard
+### 🌱 Garden Dashboard
 <p align="center">
-  <b>Cyber Dashboard</b> — A glowing dashboard with real-time animations  
+  <b>Garden Dashboard</b> — A dashboard that grows: plants that sprout, need water and change with the season, with real-time animation  
+  <br>
+  <sub>🚧 In progress — the plants are being drawn</sub>
 </p>
 
 ---
 
 ### 🎮 Indie Game Prototype
 <p align="center">
-  <b>Indie Game Prototype</b> — A 2D indie game experiment mixing art & mechanics  
+  <b>Indie Game Prototype</b> — A 2D indie game experiment mixing art & mechanics, where the upgrade system teaches programming logic  
+  <br>
+  <sub>🚧 In progress — playtested with four people, healing and scoring still to come</sub>
 </p>
 
 ---
@@ -70,14 +82,14 @@
 ---
 
 ## 🏷️ Dynamic Badges
-![Currently Working On](https://img.shields.io/badge/Currently%20Working%20On-Portifolio%20Lab-blueviolet?style=for-the-badge&logo=unity)
-![Latest Artwork](https://img.shields.io/badge/Latest%20Artwork-University%20Projects-neon?style=for-the-badge&logo=adobephotoshop)
+![Currently Working On](https://img.shields.io/badge/Currently%20Working%20On-My%20Creative%20Space-blueviolet?style=for-the-badge&logo=unity)
+![Latest Artwork](https://img.shields.io/badge/Latest%20Artwork-Pixel%20Art%20%26%20UI-blue?style=for-the-badge&logo=adobephotoshop)
 
 ---
 
 ## 🕹️ Interactive 3D Models
 <p align="center">
-  <i>Em construção — os modelos 3D interativos chegam aqui em breve.</i>
+  <i>🚧 In progress — the interactive 3D models land here when they are ready.</i>
 </p>
 
 ---
@@ -99,7 +111,7 @@
 ## 🏆 GitHub Achievements & Visuals
 <p align="center">
   <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MariahBork&theme=radical" height="180"/>
+  <img src="https://streak-stats.demolab.com?user=MariahBork&theme=radical" height="180"/>
 </p>
 
 <p align="center">
@@ -122,10 +134,11 @@
 ---
 
 ## 🎉 Fun Facts
-- 🎮 I love indie games with strong artistic direction.  
-- 🧩 I see design as a puzzle where creativity meets logic.  
-- 🌌 Cyberpunk & neon aesthetics fuel my imagination.  
-- ✨ Motto: *“Design is the art of making ideas visible.”*  
+- 🎮 I love indie games with strong artistic direction — the ones where the art tells you how to play.
+- 🧩 I see design as a puzzle where creativity meets logic, and I like both halves.
+- 🍃 Cozy and cute fuel my imagination: warm light, plants, small things, soft colours.
+- 🎧 Lo-fi while I work, and a mug of hot chocolate — coffee is not for me.
+- ✨ Motto: *“If I have to explain the interface, the interface failed.”*
 
 ---
 
